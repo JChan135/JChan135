@@ -25,7 +25,7 @@ My background spans industry, clinical, and academic data environments. I’ve d
 
 ### Featured Projects
 
-#### [Second-Look Lending: Credit Risk Modeling for Thin-File Applicants](https://github.com/Break-Through-Tech/American-Express-1A-second-look-lending) *(American Express x Break Through Tech AI Studio, Team AMEX 1A)*
+#### [[Second-Look Lending: Credit Risk Modeling for Thin-File Applicants](https://github.com/JChan135/American-Express-1A-second-look-lending)] *(American Express x Break Through Tech AI Studio, Team AMEX 1A)*
 * Worked on a 7-person team to build a credit-risk prediction and lending-decision framework on synthetic American Express challenge data (~1.2M loan applications across eight relational tables), aiming to expand credit access for applicants with no credit-bureau history ("thin-file") while balancing profit and default risk.
 * **My contributions:** aggregated and joined the eight relational tables ([#10](https://github.com/Break-Through-Tech/American-Express-1A-second-look-lending/pull/10)), started feature engineering ([#16](https://github.com/Break-Through-Tech/American-Express-1A-second-look-lending/pull/16)), built the XGBoost model ([#25](https://github.com/Break-Through-Tech/American-Express-1A-second-look-lending/pull/25)), and helped prepare the final presentation.
 * XGBoost on 92 engineered features with chronological validation reached an overall ROC-AUC of **0.769** and log loss of **0.394**, outperforming the logistic regression baseline (0.761 / 0.400).
