@@ -18,6 +18,8 @@ Aspiring Data Scientist / Data Analyst | Statistics & Data Science at Rice Unive
 
 ---
 
+![Python](https://img.shields.io/badge/Python-3776AB?logo=python&logoColor=white) ![SQL](https://img.shields.io/badge/SQL-4479A1?logo=postgresql&logoColor=white) ![R](https://img.shields.io/badge/R-276DC3?logo=r&logoColor=white) ![scikit-learn](https://img.shields.io/badge/scikit--learn-F7931E?logo=scikitlearn&logoColor=white) ![XGBoost](https://img.shields.io/badge/XGBoost-337AB7) ![Snowflake](https://img.shields.io/badge/Snowflake-29B5E8?logo=snowflake&logoColor=white) ![Power BI](https://img.shields.io/badge/Power%20BI-F2C811?logo=powerbi&logoColor=black)
+
 ### Background
 My background spans industry and academic data environments. I’ve developed pricing algorithms and statistical pipelines at Constellation Brands, built credit default prediction models using synthetic American Express data, provided data science consulting for local nonprofits through Biokind Analytics, and published precision optics research at the Laboratory for Laser Energetics. Across all domains, my goal is to apply rigorous analytical thinking to help teams build impactful, data-driven solutions.
 
